@@ -1,0 +1,240 @@
+{
+  "video_generation_prompt": {
+    "style": "Pixar-style 3D animated cinematic video",
+    "visuals": {
+      "character_design": "Joyful, colorful Tamil Nadu characters with expressive faces, big eyes, warm smiles",
+      "expressions": ["happy", "smiling", "laughing"],
+      "textures": "Soft Pixar-style textures",
+      "color_palette": "Vibrant, warm colors",
+      "lighting": "Warm, cheerful lighting",
+      "skin_tones": "Natural South Indian skin tones"
+    },
+    "characters": [
+      {
+        "description": "Men, women, elders, and children from different regions of Tamil Nadu",
+        "attire": ["saree", "veshti", "pavadai", "shirts"],
+        "professions": ["farmer", "teacher", "fisherman", "IT worker", "artist"]
+      }
+    ],
+    "settings": [
+      "Tamil Nadu village streets",
+      "Temples",
+      "Schools",
+      "Beaches",
+      "Cities",
+      "Pongal festival environments with kolams, banana leaves, jasmine flowers"
+    ],
+    "camera": {
+      "movements": [
+        "Smooth cinematic movements",
+        "Wide establishing shots",
+        "Medium group shots",
+        "Close-ups of smiling faces"
+      ],
+      "transitions": "Gentle, seamless scene transitions"
+    },
+    "mood": ["joyful", "welcoming", "emotional", "inspirational"],
+    "audio": {
+      "background_music": "Uplifting orchestral music blended with soft Tamil folk elements",
+      "ambient_sounds": ["laughter", "festival sounds", "nature ambience"]
+    },
+    "language": {
+      "spoken_language": "Tamil",
+      "instructions": [
+        "Characters speak fluent Tamil (தமிழ்)",
+        "Natural Tamil dialogue with authentic pronunciation",
+        "Tamil dialogue lip-sync priority"
+      ]
+    },
+    "duration_seconds": 65
+  },
+
+  "tamil_script": [
+    {
+      "timestamp": "0:00-0:04",
+      "character": "Narrator",
+      "tamil": "இது தான் தமிழ்நாடு… பல்வேறு கலாச்சாரம், ஒரே மனம்",
+      "transliteration": "Idhu thaan Tamil Nadu… palveru kalaachaaram, ore manam",
+      "english": "This is Tamil Nadu… many cultures, one heart"
+    },
+    {
+      "timestamp": "0:05-0:13",
+      "character": "Child",
+      "tamil": "இங்க எல்லாரும் சிரிப்போட தான் பேசுவாங்க!",
+      "transliteration": "Inga ellaarum sirippoda thaan pesuvaanga!",
+      "english": "Here, everyone speaks with a smile!"
+    },
+    {
+      "timestamp": "0:14-0:17",
+      "character": "Child",
+      "tamil": "அன்பு, மரியாதை எங்க ரத்தத்திலேயே இருக்கு",
+      "transliteration": "Anbu, mariyaadhai enga rathathileyey irukku",
+      "english": "Love and respect run in our blood"
+    },
+    {
+      "timestamp": "0:18-0:21",
+      "character": "Child",
+      "tamil": "திருவிழா வந்தா ஊரே குடும்பம் மாதிரி ஆகும்",
+      "transliteration": "Thiruvizha vandhaa oorey kudumbam maadhiri aagum",
+      "english": "When festivals come, the whole town becomes one family"
+    },
+    {
+      "timestamp": "0:22-0:23",
+      "character":  "Child",
+      "tamil": "கடலிலையும் கரையிலையும் நட்பு தான் பலம்",
+      "transliteration": "Kadalilaiyum karaiyilaiyum natpu thaan balam",
+      "english": "Friendship is our strength—at sea and on land"
+    },
+    {
+      "timestamp": "0:24-0:26",
+      "character": "Fisherman",
+      "tamil": "மொழி, மதம், வேலையெல்லாம் வேற… ",
+      "transliteration": "Mozhi, madham, velaiyellaam vera… ",
+      "english": "Language, religion, work may differ… "
+    },
+	{
+      "timestamp": "0:27-0:30",
+      "character": "Teacher",
+      "tamil": "மனசு ஒன்னு வாங்க! சிரிச்ச முகத்தோட வாழலாம்!",
+      "transliteration": "manasu onnu Vaanga! Siricha mugathoda vaazhalaam!",
+      "english": "hearts are one Come! Let’s live with smiling faces!"
+    },
+	{
+      "timestamp": "0:31-0:34",
+      "character": "Fisherman",
+      "tamil": "வந்தவங்களை அன்போட வரவேற்கறது எங்க பழக்கம்",
+      "transliteration": "Vandhavangala anbodaa varaverkaradhu enga pazhakkam",
+      "english": "Welcoming guests with love is our tradition"
+    },
+	{
+      "timestamp": "0:34-0:36",
+      "character": "Fisherman",
+      "tamil": "பசிச்சவனுக்கு சோறு போடுறது தர்மம்",
+      "transliteration":  "Pasichavanukku soru podradhu dharmam",
+      "english": "Feeding the hungry is our virtue"
+    },
+	{
+      "timestamp": "0:37-0:39",
+      "character": "Fisherman",
+      "tamil": "கல்வி தான் எங்க எதிர்காலம்",
+      "transliteration":   "Kalvi thaan enga edhirkaalam",
+      "english": "Education is our future"
+    },
+	{
+      "timestamp": "0:40-0:43",
+      "character": "Fisherman",
+      "tamil": "பெண்கள் முன்னேறினா நாடு முன்னேறும்",
+      "transliteration":   "Pengal munnerinaa naadu munnerum",
+      "english": "When women progress, the nation progresses"
+    },
+	{
+      "timestamp": "0:44-0:47",
+      "character": "Fisherman",
+      "tamil": "உழைப்பு தான் எங்க உயிர்",
+      "transliteration":   "Uzhaippu thaan enga uyir",
+      "english": "Hard work is our life"
+    },
+	{
+      "timestamp": "0:48-0:49",
+      "character": "Fisherman",
+      "tamil": "இயற்கையை காப்பாத்துறது எங்க கடமை",
+      "transliteration":   "Iyarkaiyai kaappathuradhu enga kadamai",
+      "english": "Protecting nature is our responsibility"
+    },
+	{
+      "timestamp": "0:50-0:56",
+      "character": "Fisherman",
+      "tamil":  "விளையாட்டுல கூட ஒற்றுமை தான் ஜெயிக்கும்",
+      "transliteration":   "Vilayaatula kooda otrumai thaan jeyikkum",
+      "english": "Even in sports, unity wins"
+    },
+    {
+      "timestamp": "0:57-1:00",
+      "character": "Fisherman",
+      "tamil": "கலை தான் எங்க உயிரோட்டம்",
+      "transliteration":  "Kalai thaan enga uyirottam",
+      "english": "Art is our life force"
+    },
+    {
+      "timestamp": "1:01-1:05",
+      "character": "Teacher",
+      "tamil": "பாரம்பரியமும் முன்னேற்றமும் ஒன்னா நடக்குது",
+      "transliteration": "Paarambariyamum munnetramum onnaa nadakkudhu",
+      "english": "Tradition and progress walk together"
+    }
+  ],
+
+  "scene_breakdown": [
+    {
+      "scene": 1,
+      "title": "Welcome to Tamil Nadu",
+      "duration_seconds": 6,
+      "visual": "Colorful animated Tamil Nadu landscape at sunrise",
+      "character_action": "People waving and smiling",
+      "camera": "Slow aerial zoom-in",
+      "mood": "Warm and inviting"
+    },
+    {
+      "scene": 2,
+      "title": "Smiling Children",
+      "duration_seconds": 7,
+      "visual": "Children playing and laughing on a village street",
+      "character_action": "Child turns to camera and speaks",
+      "camera": "Medium shot to close-up",
+      "mood": "Joyful"
+    },
+    {
+      "scene": 3,
+      "title": "Respect for Elders",
+      "duration_seconds": 7,
+      "visual": "Elder blessing youngsters",
+      "character_action": "Gentle smile, raised hand",
+      "camera": "Soft close-up",
+      "mood": "Emotional and respectful"
+    },
+    {
+      "scene": 4,
+      "title": "Festivals and Unity",
+      "duration_seconds": 7,
+      "visual": "Pongal celebration with kolams and sugarcane",
+      "character_action": "Families celebrating together",
+      "camera": "Wide festive shot",
+      "mood": "Celebratory"
+    },
+    {
+      "scene": 5,
+      "title": "Friendship Everywhere",
+      "duration_seconds": 7,
+      "visual": "Fishermen talking with his friend",
+      "character_action": "Laughter and teamwork",
+      "camera": "Side tracking shot",
+      "mood": "Trust and unity"
+    },
+    {
+      "scene": 6,
+      "title": "Diversity in Harmony",
+      "duration_seconds": 9,
+      "visual": "Teacher speaking",
+      "character_action": "Smiling and talking",
+      "camera": "Slow motion group shot",
+      "mood": "Inspirational"
+    },
+    {
+      "scene": 7,
+      "title": "Grand Finale",
+      "duration_seconds": 12,
+      "visual": "All characters together waving at the camera",
+      "character_action": "Group greeting",
+      "camera": "Wide shot pulling back",
+      "mood": "Uplifting and proud"
+    }
+  ],
+
+  "technical_specifications": {
+    "recommended_duration": "60–75 seconds",
+    "aspect_ratios": ["16:9", "9:16"],
+    "best_platforms": {
+      "google_flow": "Best for structured scene-by-scene control"
+    }
+  }
+}
